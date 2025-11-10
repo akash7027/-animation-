@@ -1,0 +1,15 @@
+.spinner{
+    background-color: orange;
+height: 200px;
+width: 200px;
+border-radius: 509px;
+border: 25px solid white;
+border-top:20px solid red ;
+animation: ani 2s linear infinite;
+align-items: center;
+}
+@keyframes ani{
+   to {
+    transform: rotate(360deg);
+   }
+}
